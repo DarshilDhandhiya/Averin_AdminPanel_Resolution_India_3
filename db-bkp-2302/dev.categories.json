@@ -1,0 +1,108 @@
+[{
+  "_id": {
+    "$oid": "699bf3fc55ff8339b32e4044"
+  },
+  "name": "SWITCHGEARS",
+  "description": "SIEMENS, BCH",
+  "image": "/uploads/temp/1771828191593-671918037.jpg",
+  "filters": [],
+  "createdAt": "2026-02-23T06:30:20.344Z",
+  "updatedAt": "2026-02-23T06:30:20.344Z",
+  "slug": "switchgears"
+},
+{
+  "_id": {
+    "$oid": "699bf41e55ff8339b32e4045"
+  },
+  "name": "FESTO PNEUMATICS",
+  "description": null,
+  "image": "/uploads/temp/1771828241710-888604118.jpg",
+  "filters": [],
+  "createdAt": "2026-02-23T06:30:54.088Z",
+  "updatedAt": "2026-02-23T06:30:54.088Z",
+  "slug": "festo-pneumatics"
+},
+{
+  "_id": {
+    "$oid": "699bf44155ff8339b32e4046"
+  },
+  "name": "SERVICE & SUPPORT",
+  "description": null,
+  "image": "/uploads/temp/1771828271796-146915901.webp",
+  "filters": [],
+  "createdAt": "2026-02-23T06:31:29.586Z",
+  "updatedAt": "2026-02-23T06:31:29.586Z",
+  "slug": "service-&-support"
+},
+{
+  "_id": {
+    "$oid": "699bf47a55ff8339b32e4047"
+  },
+  "name": "FLOOR STANDING ENCLOUSERS",
+  "description": null,
+  "image": "/uploads/temp/1771828318443-453121325.jpg",
+  "filters": [],
+  "createdAt": "2026-02-23T06:32:26.858Z",
+  "updatedAt": "2026-02-23T06:32:26.858Z",
+  "slug": "floor-standing-enclousers"
+},
+{
+  "_id": {
+    "$oid": "699bf4a755ff8339b32e4048"
+  },
+  "name": "ENCLOUSERS",
+  "description": null,
+  "image": "/uploads/temp/1771828384658-534817399.png",
+  "filters": [],
+  "createdAt": "2026-02-23T06:33:11.713Z",
+  "updatedAt": "2026-02-23T06:33:11.713Z",
+  "slug": "enclousers"
+},
+{
+  "_id": {
+    "$oid": "699bf50b55ff8339b32e4049"
+  },
+  "name": "AUTOMATION PRODUCTS",
+  "description": null,
+  "image": "/uploads/temp/1771828436915-128014950.jpg",
+  "filters": [],
+  "createdAt": "2026-02-23T06:34:51.287Z",
+  "updatedAt": "2026-02-23T06:34:51.287Z",
+  "slug": "automation-products"
+},
+{
+  "_id": {
+    "$oid": "699bf61555ff8339b32e404a"
+  },
+  "name": "AUTOMATION PANELS",
+  "description": "WE ARE WORKING ON SIEMENS, MITSUBISHI, ALLEN BRADLEY, EMERSON, & ALL BRANDED PLC & HMI-BASED END-TO-END SOLUTIONS",
+  "image": "/uploads/temp/1771828556534-643712971.webp",
+  "filters": [],
+  "createdAt": "2026-02-23T06:39:17.993Z",
+  "updatedAt": "2026-02-23T06:39:17.993Z",
+  "slug": "automation-panels"
+},
+{
+  "_id": {
+    "$oid": "699bf71d55ff8339b32e404b"
+  },
+  "name": "AUTOMATION",
+  "description": null,
+  "image": "/uploads/temp/1771829008402-697927270.jpg",
+  "filters": [],
+  "createdAt": "2026-02-23T06:43:41.502Z",
+  "updatedAt": "2026-02-23T06:43:41.502Z",
+  "slug": "automation"
+},
+{
+  "_id": {
+    "$oid": "699bf79c55ff8339b32e404c"
+  },
+  "name": "VFD ",
+  "description": "VFD OF SIEMENS, MITSUBISHI, DELTA & REXROTH",
+  "image": "/uploads/temp/1771829071847-835428494.jpg",
+  "filters": [],
+  "createdAt": "2026-02-23T06:45:48.069Z",
+  "updatedAt": "2026-02-23T06:45:48.069Z",
+  "slug": "vfd-"
+}]

@@ -1,0 +1,18 @@
+module.exports = {
+  ...require('./User'),
+  ...require('./Profile'),
+  ...require('./UserRole'),
+  ...require('./Customer'),
+  ...require('./Category'),
+  ...require('./Product'),
+  ...require('./Supplier'),
+  ...require('./SupplierContact'),
+  ...require('./Lead'),
+  ...require('./LeadProduct'),
+  ...require('./Quotation'),
+  ...require('./Order'),
+  ...require('./Notification'),
+  ...require('./PriceList'),
+  ...require('./QuotationFile'),
+  ...require('./ProductGroup'),
+};
