@@ -1,1 +1,0 @@
-# Averin_AdminPanel_Resolution_India_3
