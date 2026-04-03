@@ -48,7 +48,6 @@ import { useAuth } from "@/contexts/AuthContext";
 import { PageLoading } from "@/components/ui/loading-spinner";
 import { EmptyProducts, EmptySearch } from "@/components/ui/empty-state";
 import { usePagination } from "@/hooks/usePagination";
-import { DataTablePagination } from "@/components/ui/data-table-pagination";
 import { useUserProfiles } from "@/hooks/useUserProfiles";
 import { AuditInfo, AuditTableHeaders, AuditTableCells } from "@/components/AuditInfo";
 import { BulkDeleteButton } from "@/components/BulkDeleteButton";
@@ -344,13 +343,6 @@ const Products = () => {
     setIsModalOpen(true);
   };
 
-  // const handleImageUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
-  //   const files = e.target.files;
-  //   if (files) {
-  //     const imageUrls = Array.from(files).map((file) => URL.createObjectURL(file));
-  //     setFormData({ ...formData, images: [...formData.images, ...imageUrls] });
-  //   }
-  // };
    const handleImageUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
   const files = e.target.files;
   if (!files || files.length === 0) return;
@@ -361,7 +353,6 @@ const Products = () => {
   });
 
   try {
-
     console.log("Uploading images...", files);
   const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || '';
     const token = localStorage.getItem("auth_token")
@@ -375,7 +366,7 @@ const Products = () => {
 
     const response =  request.data as { images: string[] };
      const data = response.images;
- 
+  
     setFormData(prev => ({
       ...prev,
       images: [...prev.images, ...data]
@@ -386,7 +377,6 @@ const Products = () => {
     toast.error("Image upload failed");
   }
 };
-
 
   const removeImage = (index: number) => {
     const newImages = formData.images.filter((_, i) => i !== index);
@@ -1308,7 +1298,6 @@ const handleSave = async () => {
                 </div>
               )}
 
-
               <div className="flex flex-col sm:flex-row gap-2 pt-3">
                 <Button
                   onClick={handleSave}
@@ -1566,6 +1555,13 @@ const handleSave = async () => {
           <Table>
             <TableHeader>
               <TableRow className="bg-secondary">
+                <TableHead className="w-12 text-foreground border-l border-border/40">
+                  <SelectAllCheckbox
+                    checked={selectedIds.size === filteredProducts.length && filteredProducts.length > 0}
+                    indeterminate={selectedIds.size > 0 && selectedIds.size < filteredProducts.length}
+                    onCheckedChange={toggleSelectAll}
+                  />
+                </TableHead>
                 <TableHead className="text-foreground border-l border-border/40">Name</TableHead>
                 <TableHead className="text-foreground border-l border-border/40">Category</TableHead>
                 <TableHead className="text-foreground border-l border-border/40">HSN Code</TableHead>
@@ -1580,6 +1576,12 @@ const handleSave = async () => {
             <TableBody>
               {filteredProducts.map((product) => (
                 <TableRow key={product.id} className="hover:bg-secondary/50">
+                  <TableCell className="border-l border-border/40">
+                    <SelectRowCheckbox
+                      checked={selectedIds.has(product.id)}
+                      onCheckedChange={() => toggleSelectItem(product.id)}
+                    />
+                  </TableCell>
                   <TableCell className="font-medium text-foreground border-l border-border/40">
                     <div className="flex items-center gap-2">
                       {product.images && product.images.length > 0 ? (
